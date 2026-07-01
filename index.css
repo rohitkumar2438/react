@@ -1,0 +1,13 @@
+#heading{
+    background: #000;
+    color: white;
+    display: block;
+    width: 400px;
+}
+#root{
+    
+    display: flex;
+    align-items: center;
+     height: 100vh;
+     justify-content: center;
+}
